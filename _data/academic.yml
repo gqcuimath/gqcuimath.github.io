@@ -50,7 +50,7 @@ papers:
     version: v2
     revision: Revised November 30, 2026
     pdf: https://arxiv.org/pdf/2606.28910
-    local_pdf: https://gqcuimath.github.io/files/LMA_Gradient_potential.pdf
+    local_pdf: https://gqcuimath.github.io/files/LMA-Gradient-potential-est-revision.pdf
     status: Preprint
   - number: 1
     title: Local potential and Hölder estimates for the linearized Monge–Ampère equation
