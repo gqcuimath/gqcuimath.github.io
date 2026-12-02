@@ -37,8 +37,8 @@ papers:
     year: 2026
     arxiv: '2610.02071'
     version: v2
-    pdf: https://arxiv.org/pdf/2610.02071
-    local_pdf: https://gqcuimath.github.io/files/LMA_div.pdf
+    pdf: https://gqcuimath.github.io/files/LMA_div.pdf
+   # local_pdf: https://gqcuimath.github.io/files/LMA_div.pdf
     status: Preprint
   - number: 2
     title: Gradient potential estimates for linearized Monge–Ampère equations
@@ -48,9 +48,9 @@ papers:
     year: 2026
     arxiv: '2606.28910'
     version: v2
-    revision: Revised November 30, 2026
-    pdf: https://arxiv.org/pdf/2606.28910
-    local_pdf: https://gqcuimath.github.io/files/LMA-Gradient-potential-est-revision.pdf
+   # revision: Revised November 30, 2026
+    pdf: https://gqcuimath.github.io/files/LMA-Gradient-potential-est-revision.pdf
+   # local_pdf: https://gqcuimath.github.io/files/LMA-Gradient-potential-est-revision.pdf
     status: Preprint
   - number: 1
     title: Local potential and Hölder estimates for the linearized Monge–Ampère equation
@@ -64,8 +64,8 @@ papers:
     year: 2025
     arxiv: '2511.03426'
     version: v1
-    pdf: https://arxiv.org/pdf/2511.03426
-    local_pdf: https://gqcuimath.github.io/files/2511.03426v1.pdf
+    pdf: /files/2511.03426v1.pdf
+   # local_pdf: https://gqcuimath.github.io/files/2511.03426v1.pdf
     status: Preprint
 education:
   - date: Sep 2025 – present
