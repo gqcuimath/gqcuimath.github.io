@@ -92,6 +92,6 @@ home_notes: 4
 home_talks: 4
 notes:
  - date: '2026-11-02'
-   title: "Affine Bernstein problem in dimension 3 to 9"
+   title: "Affine Bernstein problem in dimensions three to nine"
    url: files/Affine_Bernstein_d3d9.pdf
 talks: []
