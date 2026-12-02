@@ -90,5 +90,9 @@ teaching:
 home_papers: 8
 home_notes: 4
 home_talks: 4
-notes: []
+notes:
+ - date: '2026-11-02'
+   title: "Affine Bernstein problem in dimension 3 to 9"
+   detail: Self-note
+   url: files/Affine_Bernstein_d3d9.pdf
 talks: []
